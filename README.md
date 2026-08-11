@@ -10,6 +10,4 @@
 
 (Kit) Kitkat!!! I always feel so safe around u it's so great,, I love talking with u and hanging out with u even if we're just sitting there in silence like weirdos... ur so amaze amaze amazing and I'm so glad we're friends <3
 
-(Crow) I love annoying u,, ur one of the first few people I really befriended on ponytown and ur honestly so cool!! ur skins are always so gorgeous and I love hearing about your cats and your interests and just about u in general, thank yew so much for tolerating me this past while :33
-
 THIS IS STILL A WIP OKAY,, if ur not on here u can always ask 2 be added if I'm not already planning on adding u
